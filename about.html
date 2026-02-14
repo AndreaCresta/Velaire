@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vélaire Parfums | La Maison</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Bodoni+Moda:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="bg-white">
+  <!-- Navbar Standard (Solid - Bianca) -->
+  <nav class="navbar navbar-standard-luxury navbar-light bg-white border-bottom">
+    <div class="container-fluid">
+      <div class="navbar-content-wrapper">
+        <!-- Zona Sinistra: Logo -->
+        <div class="navbar-left">
+          <a class="navbar-brand-luxury-standard" href="index.html">VÉLAIRE</a>
+        </div>
+
+        <!-- Zona Centro: Link Navigazione -->
+        <div class="navbar-center">
+          <ul class="navbar-nav-center">
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="index.html">Home</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="shop.html">Prodotti</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard active" aria-current="page" href="about.html">Chi Siamo</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="contact.html">Contatti</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Zona Destra: Icone -->
+        <div class="navbar-right">
+          <div class="navbar-search-container">
+            <input type="text" class="navbar-search-input" id="navbar-search-input" placeholder="Cerca..."
+              style="display: none;">
+            <button class="navbar-icon-btn-standard" type="button" aria-label="Cerca" id="navbar-search-btn">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z"
+                  fill="currentColor" />
+              </svg>
+            </button>
+          </div>
+          <button class="navbar-icon-btn-standard" type="button" aria-label="Account">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M9 0C4.03 0 0 4.03 0 9C0 13.97 4.03 18 9 18C13.97 18 18 13.97 18 9C18 4.03 13.97 0 9 0ZM9 4C10.66 4 12 5.34 12 7C12 8.66 10.66 10 9 10C7.34 10 6 8.66 6 7C6 5.34 7.34 4 9 4ZM9 16C6.67 16 4.69 14.73 3.5 12.75C3.57 11.5 5.83 10.75 9 10.75C12.17 10.75 14.43 11.5 14.5 12.75C13.31 14.73 11.33 16 9 16Z"
+                fill="currentColor" />
+            </svg>
+          </button>
+          <a class="navbar-icon-btn-standard position-relative" href="cart.html" aria-label="Carrello">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M6 16.5C7.38 16.5 8.5 15.38 8.5 14C8.5 12.62 7.38 11.5 6 11.5C4.62 11.5 3.5 12.62 3.5 14C3.5 15.38 4.62 16.5 6 16.5ZM6 13C6.55 13 7 13.45 7 14C7 14.55 6.55 15 6 15C5.45 15 5 14.55 5 14C5 13.45 5.45 13 6 13ZM13 16.5C14.38 16.5 15.5 15.38 15.5 14C15.5 12.62 14.38 11.5 13 11.5C11.62 11.5 10.5 12.62 10.5 14C10.5 15.38 11.62 16.5 13 16.5ZM13 13C13.55 13 14 13.45 14 14C14 14.55 13.55 15 13 15C12.45 15 12 14.55 12 14C12 13.45 12.45 13 13 13ZM17 4H4.5L3.5 1H0.5V2.5H2.5L5.5 10.5H14.5L17 4ZM15.5 9.5H6.5L5 5.5H15.5L15.5 9.5Z"
+                fill="currentColor" />
+            </svg>
+            <span class="navbar-cart-badge-standard" id="cart-count-badge">0</span>
+          </a>
+        </div>
+        <button class="mobile-nav-toggle" aria-label="Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+    </div>
+  </nav>
+
+  <div class="mobile-full-menu">
+    <ul class="mobile-menu-nav">
+      <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+      <li><a href="shop.html" class="mobile-menu-link">Prodotti</a></li>
+      <li><a href="about.html" class="mobile-menu-link">Chi Siamo</a></li>
+      <li><a href="blog.html" class="mobile-menu-link">Blog</a></li>
+      <li><a href="contact.html" class="mobile-menu-link">Contatti</a></li>
+    </ul>
+    <div class="mobile-menu-icons">
+      <button class="navbar-icon-btn-standard" type="button" aria-label="Cerca">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <button class="navbar-icon-btn-standard" type="button" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M9 0C4.03 0 0 4.03 0 9C0 13.97 4.03 18 9 18C13.97 18 18 13.97 18 9C18 4.03 13.97 0 9 0ZM9 4C10.66 4 12 5.34 12 7C12 8.66 10.66 10 9 10C7.34 10 6 8.66 6 7C6 5.34 7.34 4 9 4ZM9 16C6.67 16 4.69 14.73 3.5 12.75C3.57 11.5 5.83 10.75 9 10.75C12.17 10.75 14.43 11.5 14.5 12.75C13.31 14.73 11.33 16 9 16Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <a class="navbar-icon-btn-standard position-relative" href="cart.html" aria-label="Carrello">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M6 16.5C7.38 16.5 8.5 15.38 8.5 14C8.5 12.62 7.38 11.5 6 11.5C4.62 11.5 3.5 12.62 3.5 14C3.5 15.38 4.62 16.5 6 16.5ZM6 13C6.55 13 7 13.45 7 14C7 14.55 6.55 15 6 15C5.45 15 5 14.55 5 14C5 13.45 5.45 13 6 13ZM13 16.5C14.38 16.5 15.5 15.38 15.5 14C15.5 12.62 14.38 11.5 13 11.5C11.62 11.5 10.5 12.62 10.5 14C10.5 15.38 11.62 16.5 13 16.5ZM13 13C13.55 13 14 13.45 14 14C14 14.55 13.55 15 13 15C12.45 15 12 14.55 12 14C12 13.45 12.45 13 13 13ZM17 4H4.5L3.5 1H0.5V2.5H2.5L5.5 10.5H14.5L17 4ZM15.5 9.5H6.5L5 5.5H15.5L15.5 9.5Z"
+            fill="currentColor" />
+        </svg>
+        <span class="navbar-cart-badge-standard" id="cart-count-badge-mobile">0</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 1. HERO SECTION -->
+  <section class="py-5">
+    <div class="container text-center">
+      <div class="small text-muted mb-4" style="font-family: 'Bodoni Moda', serif;">Home / Chi siamo</div>
+      <h1 class="editorial-h1 about-hero-title">CHI SIAMO</h1>
+    </div>
+  </section>
+
+  <!-- 2. SEZIONE 'LA NOSTRA STORIA' -->
+  <section class="about-story-section">
+    <div class="container-fluid g-0">
+      <img src="assets/img/about/storia.jpg" alt="La nostra storia - Vélaire" class="about-full-image">
+    </div>
+    <div class="container py-5">
+      <h2 class="editorial-h2" style="font-family: 'Bodoni Moda', serif;">La nostra storia</h2>
+      <p class="editorial-body" style="text-align: justify;">
+        Vélaire nasce da un'idea semplice ma ambiziosa: catturare l'anima delle emozioni attraverso il profumo. Non
+        creiamo semplici fragranze, ma raccontiamo storie. Ogni boccetta è un viaggio sensoriale, un colore, una
+        suggestione, un ricordo da indossare sulla pelle. I nostri profumi prendono forma dall'osservazione del mondo
+        che ci circonda: dagli elementi naturali, dalla luce che cambia durante il giorno, dai gesti più intimi e
+        delicati dell'essere umano.
+      </p>
+      <p class="editorial-body" style="text-align: justify;">
+        Siamo un atelier indipendente, uno spazio di ricerca e sperimentazione in cui la tradizione profumiera dialoga
+        con un approccio artistico e contemporaneo. Negli ultimi anni, Vélaire ha intrapreso un'evoluzione naturale del
+        proprio percorso: accanto alle nostre creazioni, abbiamo scelto di accogliere e selezionare altri brand di
+        profumeria di nicchia, affini alla nostra visione e ai nostri valori. Questa scelta ha trasformato Vélaire in
+        uno shop dedicato a fragranze uniche ed esclusive, un luogo in cui scoprire profumi ricercati, autentici e
+        lontani dalla produzione di massa.
+      </p>
+      <p class="editorial-body" style="text-align: justify;">
+        Vélaire è pensato per chi vive il profumo come un'estensione della propria identità. È un velo invisibile che
+        avvolge, accarezza e, allo stesso tempo, svela ciò che sei, accompagnandoti in ogni momento con discrezione,
+        eleganza e carattere.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. UNA TRADIZIONE -->
+  <section class="py-5 tradition-section">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-12">
+          <h2 class="editorial-h2" style="font-family: 'Bodoni Moda', serif;">Una tradizione</h2>
+        </div>
+      </div>
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img src="assets/img/about/vaniglia.jpg" alt="Una tradizione - Vélaire"
+            class="img-fluid w-100 tradition-image">
+        </div>
+        <div class="col-md-6">
+          <p class="editorial-body" style="text-align: justify;">
+            Ispirati alla grande scuola della profumeria europea, lavoriamo con nasi esperti e artigiani che credono
+            ancora nel valore del tempo. Le nostre fragranze sono composte con ingredienti selezionati, provenienti da
+            coltivazioni etiche, e realizzate in piccoli lotti per garantire qualità, autenticità e unicità. Ogni
+            profumo è rifinito a mano, con un'attenzione quasi rituale.
+          </p>
+          <p class="editorial-body" style="text-align: justify;">
+            Per noi, il profumo è un dialogo: nasce dall'incontro tra chi crea e chi lo indossa. Per questo amiamo
+            ascoltare le persone che scelgono Vélaire.
+          </p>
+          <p class="editorial-body" style="text-align: justify;">
+            Se desideri conoscere meglio il nostro mondo, ricevere un consiglio personalizzato o semplicemente entrare
+            in contatto con noi, saremo felici di accompagnarti nella scoperta della fragranza più adatta a te.
+          </p>
+          <div class="mt-4">
+            <a href="contact.html" class="btn btn-contact-custom">Contattaci</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. LA FILOSOFIA -->
+  <section class="py-5 philosophy-section" style="background-color: #f8f9fa;">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <h2 class="editorial-h2" style="font-family: 'Bodoni Moda', serif;">La Filosofia Vélaire</h2>
+          <p class="editorial-body fw-bold mt-3 mb-4" style="font-weight: 500; font-family: 'Bodoni Moda', serif;">
+            Crediamo che il profumo non sia un accessorio, ma una dichiarazione di presenza.
+          </p>
+          <p class="editorial-body" style="text-align: justify;">
+            Vélaire celebra l'identità fluida, libera, multisensoriale. I nostri blend non seguono le mode, ma parlano
+            all'anima di chi li indossa. Alcuni profumi sono teneri, altri sono incendiari, come le emozioni vere.
+          </p>
+          <p class="editorial-body" style="text-align: justify;">
+            Ispirati alla grande scuola della profumeria europea, lavoriamo con nasi esperti e artigiani che credono
+            ancora nel valore del tempo. Le nostre fragranze sono composte con ingredienti selezionati, provenienti da
+            coltivazioni etiche, e realizzate in piccoli lotti per garantire qualità, autenticità e unicità. Ogni
+            profumo è rifinito a mano, con un'attenzione quasi rituale.
+          </p>
+          <p class="editorial-body" style="text-align: justify;">
+            Per noi, il profumo è un dialogo: nasce dall'incontro tra chi crea e chi lo indossa. Per questo amiamo
+            ascoltare le persone che scelgono Vélaire.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <img src="assets/img/about/vaniglia2.jpg" alt="La Filosofia Vélaire" class="img-fluid w-100 tradition-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. IL TEAM -->
+  <section class="py-5 team-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 mb-5">
+          <h2 class="editorial-h2" style="font-family: 'Bodoni Moda', serif;">I volti dietro a Vélaire</h2>
+          <p class="team-intro-text">
+            Vélaire è nato dalla passione e dalla visione di due fondatori che credono nel potere del profumo come forma
+            d'arte. Andrea e Dalila hanno unito le loro competenze e sensibilità per creare un atelier dove tradizione e
+            innovazione si incontrano, dando vita a fragranze uniche che raccontano storie autentiche.
+          </p>
+        </div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5 col-lg-4 text-center">
+          <div class="team-member-card">
+            <img src="assets/img/team/dalila.jpeg" alt="Dalila Sisti" class="team-member-img">
+            <div class="team-member-info">
+              <div class="team-member-name">Dalila Sisti</div>
+              <div class="team-member-role">Fondatrice</div>
+              <div class="team-member-social mt-3">
+                <a href="https://instagram.com" target="_blank" class="team-social-btn" aria-label="Instagram">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                  </svg>
+                </a>
+                <a href="https://facebook.com" target="_blank" class="team-social-btn" aria-label="Facebook">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                  </svg>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="team-social-btn" aria-label="LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5 col-lg-4 text-center">
+          <div class="team-member-card">
+            <img src="assets/img/team/andrea.png" alt="Andrea Cresta" class="team-member-img">
+            <div class="team-member-info">
+              <div class="team-member-name">Andrea Cresta</div>
+              <div class="team-member-role">Fondatore</div>
+              <div class="team-member-social mt-3">
+                <a href="https://instagram.com" target="_blank" class="team-social-btn" aria-label="Instagram">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                  </svg>
+                </a>
+                <a href="https://facebook.com" target="_blank" class="team-social-btn" aria-label="Facebook">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                  </svg>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="team-social-btn" aria-label="LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. IL METODO VÉLAIRE -->
+  <section class="py-5 method-velaire-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 mb-5">
+          <h2 class="editorial-h2" style="font-family: 'Bodoni Moda', serif;">Il Metodo Vélaire</h2>
+          <p class="method-intro-text">
+            Ogni profumo Vélaire nasce da un processo artigianale che unisce tradizione e innovazione. Tre principi
+            fondamentali guidano la nostra creazione: la qualità della materia prima, il rispetto dei tempi naturali e
+            l'autenticità dell'espressione. Non produciamo in serie, ma creiamo fragranze uniche che raccontano storie e
+            catturano emozioni.
+          </p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+          <div class="h5" style="font-family: 'Bodoni Moda', serif; font-size: 1.5rem; margin-bottom: 1rem;">01 Materia
+          </div>
+          <p class="editorial-body-light">
+            Non usiamo basi pronte. Ogni profumo parte dalla materia grezza: la rosa viene da campi che conosciamo, il
+            bergamotto ha un nome e cognome.
+          </p>
+        </div>
+        <div class="col-md-4 mb-4 mb-md-0">
+          <div class="h5" style="font-family: 'Bodoni Moda', serif; font-size: 1.5rem; margin-bottom: 1rem;">02 Tempo
+          </div>
+          <p class="editorial-body-light">
+            Rispettiamo i tempi di macerazione. Se un profumo ha bisogno di 6 settimane per maturare, noi gliene diamo
+            7. La fretta è nemica della qualità.
+          </p>
+        </div>
+        <div class="col-md-4">
+          <div class="h5" style="font-family: 'Bodoni Moda', serif; font-size: 1.5rem; margin-bottom: 1rem;">03 Anima
+          </div>
+          <p class="editorial-body-light">
+            Non seguiamo i trend di mercato. Creiamo solo ciò che indosseremmo noi stessi. Ogni fragranza è un pezzo
+            della nostra biografia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. VOCI E IMPRESSIONI -->
+  <section class="py-5 testimonials-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 mb-4">
+          <h2 class="editorial-h2" style="font-family: 'Bodoni Moda', serif;">Voci e impressioni</h2>
+          <p class="testimonial-subtitle">Racconti di chi ha scelto Vélaire</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card-new">
+            <p class="testimonial-quote-new">
+              "Scoprire Vélaire è stato come entrare in un mondo fatto di calma, ricerca e bellezza. Ogni profumo ha
+              un'identità precisa e accompagna senza mai sovrastare."
+            </p>
+            <div class="testimonial-profile">
+              <img src="assets/img/testimonials/luca.png" alt="Luca" class="testimonial-avatar">
+              <div class="testimonial-name-new">Luca</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card-new">
+            <p class="testimonial-quote-new">
+              "Non si tratta solo di acquistare una fragranza, ma di vivere un'esperienza. L'attenzione ai dettagli e il
+              racconto che accompagna ogni profumo fanno davvero la differenza."
+            </p>
+            <div class="testimonial-profile">
+              <img src="assets/img/testimonials/matteo.png" alt="Matteo" class="testimonial-avatar">
+              <div class="testimonial-name-new">Matteo</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card-new">
+            <p class="testimonial-quote-new">
+              "Vélaire mi ha aiutato a trovare un profumo che sento davvero mio. Un approccio raro, intimo e lontano
+              dalla logica commerciale."
+            </p>
+            <div class="testimonial-profile">
+              <img src="assets/img/testimonials/francesca.png" alt="Francesca" class="testimonial-avatar">
+              <div class="testimonial-name-new">Francesca</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- Col 1: Brand -->
+        <div class="col-lg-3">
+          <a href="index.html" class="footer-brand">VÉLAIRE</a>
+          <div class="small" style="color: rgba(255,255,255,0.6); line-height: 1.8;">
+            <p class="mb-2">
+              Via delle Essenze, 14<br>
+              20121 Milano (MI), Italia
+            </p>
+            <p class="mb-2">
+              Telefono: (+39) 339 551 2458<br>
+              Fax: 019 615692
+            </p>
+            <p class="mb-0">
+              Hai bisogno di aiuto?<br>
+              <a href="mailto:info@velaireparfums.com" style="color: #fff; text-decoration: none;">Contattaci:
+                info@velaireparfums.com</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="col-6 col-lg-3">
+          <h5 class="footer-title">Navigazione</h5>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="shop.html" class="footer-link">Prodotti</a></li>
+            <li><a href="about.html" class="footer-link">Chi Siamo</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contact.html" class="footer-link">Contatti</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Useful Links -->
+        <div class="col-6 col-lg-3">
+          <h5 class="footer-title">Link Utili</h5>
+          <ul class="footer-links-list">
+            <li><a href="shop.html" class="footer-link">Nuovi prodotti</a></li>
+            <li><a href="#" class="footer-link"
+                onclick="document.querySelector('.mobile-nav-toggle').click(); setTimeout(() => document.getElementById('navbar-search-input')?.focus(), 500); return false;">Cerca</a>
+            </li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter -->
+        <div class="col-lg-3">
+          <h5 class="footer-title">Newsletter</h5>
+          <p class="footer-newsletter-text">Iscriviti per novità esclusive.</p>
+          <form class="footer-newsletter-form">
+            <input type="email" class="footer-input" placeholder="La tua email">
+            <button type="submit" class="footer-submit-btn">Iscriviti</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom">
+        <div class="footer-social-icons">
+          <a href="#" class="footer-social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 3.8 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6" />
+            </svg>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036c-2.148 0-2.791 1.657-2.791 3.593v1.657h4.014l-1.683 3.667h-2.331v7.98h-4.023z" />
+            </svg>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </a>
+        </div>
+        <p class="footer-copyright">
+          © 2025 Vélaire Parfums. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Menu Account Dropdown -->
+  <div class="account-menu-dropdown" id="accountMenu" style="display: none;">
+    <div class="account-menu-content">
+      <a href="#" class="account-menu-item">Il Mio Profilo</a>
+      <a href="#" class="account-menu-item">I Miei Ordini</a>
+      <a href="#" class="account-menu-item">Preferiti</a>
+      <a href="#" class="account-menu-item">Impostazioni</a>
+      <div class="account-menu-divider"></div>
+      <a href="#" class="account-menu-item">Esci</a>
+    </div>
+  </div>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('click', (e) => {
+      const accountMenu = document.getElementById('accountMenu');
+      const accountBtn = e.target.closest('.navbar-icon-btn-standard[aria-label="Account"]');
+      if (accountMenu && !accountMenu.contains(e.target) && !accountBtn) {
+        accountMenu.style.display = 'none';
+      }
+    });
+  </script>
+  <div class="mobile-full-menu">
+    <ul class="mobile-menu-nav">
+      <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+      <li><a href="shop.html" class="mobile-menu-link">Prodotti</a></li>
+      <li><a href="about.html" class="mobile-menu-link">Chi Siamo</a></li>
+      <li><a href="blog.html" class="mobile-menu-link">Blog</a></li>
+      <li><a href="contact.html" class="mobile-menu-link">Contatti</a></li>
+    </ul>
+    <div class="mobile-menu-icons">
+      <button class="navbar-icon-btn" type="button" aria-label="Cerca">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <button class="navbar-icon-btn" type="button" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M9 0C4.03 0 0 4.03 0 9C0 13.97 4.03 18 9 18C13.97 18 18 13.97 18 9C18 4.03 13.97 0 9 0ZM9 4C10.66 4 12 5.34 12 7C12 8.66 10.66 10 9 10C7.34 10 6 8.66 6 7C6 5.34 7.34 4 9 4ZM9 16C6.67 16 4.69 14.73 3.5 12.75C3.57 11.5 5.83 10.75 9 10.75C12.17 10.75 14.43 11.5 14.5 12.75C13.31 14.73 11.33 16 9 16Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <a class="navbar-icon-btn position-relative" href="cart.html" aria-label="Carrello">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M6 16.5C7.38 16.5 8.5 15.38 8.5 14C8.5 12.62 7.38 11.5 6 11.5C4.62 11.5 3.5 12.62 3.5 14C3.5 15.38 4.62 16.5 6 16.5ZM6 13C6.55 13 7 13.45 7 14C7 14.55 6.55 15 6 15C5.45 15 5 14.55 5 14C5 13.45 5.45 13 6 13ZM13 16.5C14.38 16.5 15.5 15.38 15.5 14C15.5 12.62 14.38 11.5 13 11.5C11.62 11.5 10.5 12.62 10.5 14C10.5 15.38 11.62 16.5 13 16.5ZM13 13C13.55 13 14 13.45 14 14C14 14.55 13.55 15 13 15C12.45 15 12 14.55 12 14C12 13.45 12.45 13 13 13ZM17 4H4.5L3.5 1H0.5V2.5H2.5L5.5 10.5H14.5L17 4ZM15.5 9.5H6.5L5 5.5H15.5L15.5 9.5Z"
+            fill="currentColor" />
+        </svg>
+        <span class="navbar-cart-badge" id="cart-count-badge-mobile">0</span>
+      </a>
+    </div>
+  </div>
+</body>
+
+</html>

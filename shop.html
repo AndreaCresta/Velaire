@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vélaire Parfums | Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Bodoni+Moda:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body data-page="shop">
+  <nav class="navbar navbar-standard-luxury navbar-light bg-white border-bottom">
+    <div class="container-fluid">
+      <div class="navbar-content-wrapper">
+        <!-- Zona Sinistra: Logo -->
+        <div class="navbar-left">
+          <a class="navbar-brand-luxury-standard" href="index.html">VÉLAIRE</a>
+        </div>
+
+        <!-- Zona Centro: Link Navigazione -->
+        <div class="navbar-center">
+          <ul class="navbar-nav-center">
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="index.html">Home</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard active" aria-current="page" href="shop.html">Prodotti</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="about.html">Chi Siamo</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item-center">
+              <a class="nav-link-luxury-standard" href="contact.html">Contatti</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Zona Destra: Icone -->
+        <div class="navbar-right">
+          <div class="navbar-search-container">
+            <input type="text" class="navbar-search-input" id="navbar-search-input" placeholder="Cerca..."
+              style="display: none;">
+            <button class="navbar-icon-btn-standard" type="button" aria-label="Cerca" id="navbar-search-btn">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z"
+                  fill="currentColor" />
+              </svg>
+            </button>
+          </div>
+          <button class="navbar-icon-btn-standard" type="button" aria-label="Account">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M9 0C4.03 0 0 4.03 0 9C0 13.97 4.03 18 9 18C13.97 18 18 13.97 18 9C18 4.03 13.97 0 9 0ZM9 4C10.66 4 12 5.34 12 7C12 8.66 10.66 10 9 10C7.34 10 6 8.66 6 7C6 5.34 7.34 4 9 4ZM9 16C6.67 16 4.69 14.73 3.5 12.75C3.57 11.5 5.83 10.75 9 10.75C12.17 10.75 14.43 11.5 14.5 12.75C13.31 14.73 11.33 16 9 16Z"
+                fill="currentColor" />
+            </svg>
+          </button>
+          <a class="navbar-icon-btn-standard position-relative" href="cart.html" aria-label="Carrello">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M6 16.5C7.38 16.5 8.5 15.38 8.5 14C8.5 12.62 7.38 11.5 6 11.5C4.62 11.5 3.5 12.62 3.5 14C3.5 15.38 4.62 16.5 6 16.5ZM6 13C6.55 13 7 13.45 7 14C7 14.55 6.55 15 6 15C5.45 15 5 14.55 5 14C5 13.45 5.45 13 6 13ZM13 16.5C14.38 16.5 15.5 15.38 15.5 14C15.5 12.62 14.38 11.5 13 11.5C11.62 11.5 10.5 12.62 10.5 14C10.5 15.38 11.62 16.5 13 16.5ZM13 13C13.55 13 14 13.45 14 14C14 14.55 13.55 15 13 15C12.45 15 12 14.55 12 14C12 13.45 12.45 13 13 13ZM17 4H4.5L3.5 1H0.5V2.5H2.5L5.5 10.5H14.5L17 4ZM15.5 9.5H6.5L5 5.5H15.5L15.5 9.5Z"
+                fill="currentColor" />
+            </svg>
+            <span class="navbar-cart-badge-standard" id="cart-count-badge">0</span>
+          </a>
+        </div>
+        <button class="mobile-nav-toggle" aria-label="Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+    </div>
+  </nav>
+
+  <div class="mobile-full-menu">
+    <ul class="mobile-menu-nav">
+      <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+      <li><a href="shop.html" class="mobile-menu-link">Prodotti</a></li>
+      <li><a href="about.html" class="mobile-menu-link">Chi Siamo</a></li>
+      <li><a href="blog.html" class="mobile-menu-link">Blog</a></li>
+      <li><a href="contact.html" class="mobile-menu-link">Contatti</a></li>
+    </ul>
+    <div class="mobile-menu-icons">
+      <button class="navbar-icon-btn-standard" type="button" aria-label="Cerca">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <button class="navbar-icon-btn-standard" type="button" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M9 0C4.03 0 0 4.03 0 9C0 13.97 4.03 18 9 18C13.97 18 18 13.97 18 9C18 4.03 13.97 0 9 0ZM9 4C10.66 4 12 5.34 12 7C12 8.66 10.66 10 9 10C7.34 10 6 8.66 6 7C6 5.34 7.34 4 9 4ZM9 16C6.67 16 4.69 14.73 3.5 12.75C3.57 11.5 5.83 10.75 9 10.75C12.17 10.75 14.43 11.5 14.5 12.75C13.31 14.73 11.33 16 9 16Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <a class="navbar-icon-btn-standard position-relative" href="cart.html" aria-label="Carrello">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M6 16.5C7.38 16.5 8.5 15.38 8.5 14C8.5 12.62 7.38 11.5 6 11.5C4.62 11.5 3.5 12.62 3.5 14C3.5 15.38 4.62 16.5 6 16.5ZM6 13C6.55 13 7 13.45 7 14C7 14.55 6.55 15 6 15C5.45 15 5 14.55 5 14C5 13.45 5.45 13 6 13ZM13 16.5C14.38 16.5 15.5 15.38 15.5 14C15.5 12.62 14.38 11.5 13 11.5C11.62 11.5 10.5 12.62 10.5 14C10.5 15.38 11.62 16.5 13 16.5ZM13 13C13.55 13 14 13.45 14 14C14 14.55 13.55 15 13 15C12.45 15 12 14.55 12 14C12 13.45 12.45 13 13 13ZM17 4H4.5L3.5 1H0.5V2.5H2.5L5.5 10.5H14.5L17 4ZM15.5 9.5H6.5L5 5.5H15.5L15.5 9.5Z"
+            fill="currentColor" />
+        </svg>
+        <span class="navbar-cart-badge-standard" id="cart-count-badge-mobile">0</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="py-5">
+    <div class="container text-center">
+      <div class="small text-muted mb-4" style="font-family: 'Bodoni Moda', serif;">Home / Shop</div>
+      <h1 class="editorial-h1 about-hero-title">SHOP</h1>
+    </div>
+  </header>
+
+  <!-- Sezione Filtri -->
+  <section class="shop-filters-section py-4 border-bottom bg-white">
+    <div class="container" id="shop-filters">
+      <div class="shop-filters-wrapper">
+        <!-- Filtri Brand -->
+        <div class="filter-group">
+          <label class="filter-label" style="font-family: 'Bodoni Moda', serif;">Brand</label>
+          <div class="filter-buttons">
+            <button class="filter-btn-shop brand-filter-btn active" data-brand="all">
+              Tutti i Brand
+            </button>
+            <button class="filter-btn-shop brand-filter-btn" data-brand="velaire">
+              Mondo Vélaire
+            </button>
+            <button class="filter-btn-shop brand-filter-btn" data-brand="others">
+              Altri Brand
+            </button>
+          </div>
+        </div>
+
+        <!-- Separatore -->
+        <div class="filter-separator"></div>
+
+        <!-- Filtri Genere -->
+        <div class="filter-group">
+          <label class="filter-label" style="font-family: 'Bodoni Moda', serif;">Genere</label>
+          <div class="filter-buttons">
+            <button class="filter-btn-shop filter-btn active" data-filter="all">
+              Tutti
+            </button>
+            <button class="filter-btn-shop filter-btn" data-filter="uomo">
+              Uomo
+            </button>
+            <button class="filter-btn-shop filter-btn" data-filter="donna">
+              Donna
+            </button>
+            <button class="filter-btn-shop filter-btn" data-filter="unisex">
+              Unisex
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="py-5">
+    <div class="container">
+      <p class="text-secondary mb-5">
+        Profumi di nicchia, confezionati con materie prime ricercate.
+      </p>
+      <div class="row g-3 g-md-4" id="shop-grid"></div>
+    </div>
+    <button type="button" class="btn filter-fab d-block d-md-none"
+      onclick="document.getElementById('shop-filters').scrollIntoView({ behavior: 'smooth' })">
+      Filtra
+    </button>
+  </main>
+
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- Col 1: Brand -->
+        <div class="col-lg-3">
+          <a href="index.html" class="footer-brand">VÉLAIRE</a>
+          <div class="small" style="color: rgba(255,255,255,0.6); line-height: 1.8;">
+            <p class="mb-2">
+              Via delle Essenze, 14<br>
+              20121 Milano (MI), Italia
+            </p>
+            <p class="mb-2">
+              Telefono: (+39) 339 551 2458<br>
+              Fax: 019 615692
+            </p>
+            <p class="mb-0">
+              Hai bisogno di aiuto?<br>
+              <a href="mailto:info@velaireparfums.com" style="color: #fff; text-decoration: none;">Contattaci:
+                info@velaireparfums.com</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="col-6 col-lg-3">
+          <h5 class="footer-title">Navigazione</h5>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="shop.html" class="footer-link">Prodotti</a></li>
+            <li><a href="about.html" class="footer-link">Chi Siamo</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contact.html" class="footer-link">Contatti</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Useful Links -->
+        <div class="col-6 col-lg-3">
+          <h5 class="footer-title">Link Utili</h5>
+          <ul class="footer-links-list">
+            <li><a href="shop.html" class="footer-link">Nuovi prodotti</a></li>
+            <li><a href="#" class="footer-link"
+                onclick="document.querySelector('.mobile-nav-toggle').click(); setTimeout(() => document.getElementById('navbar-search-input')?.focus(), 500); return false;">Cerca</a>
+            </li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter -->
+        <div class="col-lg-3">
+          <h5 class="footer-title">Newsletter</h5>
+          <p class="footer-newsletter-text">Iscriviti per novità esclusive.</p>
+          <form class="footer-newsletter-form">
+            <input type="email" class="footer-input" placeholder="La tua email">
+            <button type="submit" class="footer-submit-btn">Iscriviti</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom">
+        <div class="footer-social-icons">
+          <a href="#" class="footer-social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 3.8 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6" />
+            </svg>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036c-2.148 0-2.791 1.657-2.791 3.593v1.657h4.014l-1.683 3.667h-2.331v7.98h-4.023z" />
+            </svg>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </a>
+        </div>
+        <p class="footer-copyright">
+          © 2025 Vélaire Parfums. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Menu Account Dropdown -->
+  <div class="account-menu-dropdown" id="accountMenu" style="display: none;">
+    <div class="account-menu-content">
+      <a href="#" class="account-menu-item">Il Mio Profilo</a>
+      <a href="#" class="account-menu-item">I Miei Ordini</a>
+      <a href="#" class="account-menu-item">Preferiti</a>
+      <a href="#" class="account-menu-item">Impostazioni</a>
+      <div class="account-menu-divider"></div>
+      <a href="#" class="account-menu-item">Esci</a>
+    </div>
+  </div>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('click', (e) => {
+      const accountMenu = document.getElementById('accountMenu');
+      const accountBtn = e.target.closest('.navbar-icon-btn[aria-label="Account"], .navbar-icon-btn-standard[aria-label="Account"]');
+      if (accountMenu && !accountMenu.contains(e.target) && !accountBtn) {
+        accountMenu.style.display = 'none';
+      }
+    });
+  </script>
+  <div class="mobile-full-menu">
+    <ul class="mobile-menu-nav">
+      <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+      <li><a href="shop.html" class="mobile-menu-link">Prodotti</a></li>
+      <li><a href="about.html" class="mobile-menu-link">Chi Siamo</a></li>
+      <li><a href="blog.html" class="mobile-menu-link">Blog</a></li>
+      <li><a href="contact.html" class="mobile-menu-link">Contatti</a></li>
+    </ul>
+    <div class="mobile-menu-icons">
+      <button class="navbar-icon-btn" type="button" aria-label="Cerca">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <button class="navbar-icon-btn" type="button" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M9 0C4.03 0 0 4.03 0 9C0 13.97 4.03 18 9 18C13.97 18 18 13.97 18 9C18 4.03 13.97 0 9 0ZM9 4C10.66 4 12 5.34 12 7C12 8.66 10.66 10 9 10C7.34 10 6 8.66 6 7C6 5.34 7.34 4 9 4ZM9 16C6.67 16 4.69 14.73 3.5 12.75C3.57 11.5 5.83 10.75 9 10.75C12.17 10.75 14.43 11.5 14.5 12.75C13.31 14.73 11.33 16 9 16Z"
+            fill="currentColor" />
+        </svg>
+      </button>
+      <a class="navbar-icon-btn position-relative" href="cart.html" aria-label="Carrello">
+        <svg width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M6 16.5C7.38 16.5 8.5 15.38 8.5 14C8.5 12.62 7.38 11.5 6 11.5C4.62 11.5 3.5 12.62 3.5 14C3.5 15.38 4.62 16.5 6 16.5ZM6 13C6.55 13 7 13.45 7 14C7 14.55 6.55 15 6 15C5.45 15 5 14.55 5 14C5 13.45 5.45 13 6 13ZM13 16.5C14.38 16.5 15.5 15.38 15.5 14C15.5 12.62 14.38 11.5 13 11.5C11.62 11.5 10.5 12.62 10.5 14C10.5 15.38 11.62 16.5 13 16.5ZM13 13C13.55 13 14 13.45 14 14C14 14.55 13.55 15 13 15C12.45 15 12 14.55 12 14C12 13.45 12.45 13 13 13ZM17 4H4.5L3.5 1H0.5V2.5H2.5L5.5 10.5H14.5L17 4ZM15.5 9.5H6.5L5 5.5H15.5L15.5 9.5Z"
+            fill="currentColor" />
+        </svg>
+        <span class="navbar-cart-badge" id="cart-count-badge-mobile">0</span>
+      </a>
+    </div>
+  </div>
+</body>
+
+</html>
